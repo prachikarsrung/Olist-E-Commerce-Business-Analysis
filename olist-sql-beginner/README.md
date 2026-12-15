@@ -56,8 +56,4 @@ You can also open `olist.db` in **DB Browser for SQLite** (free) and paste any q
 - `docs/data_dictionary.md` - what each table and column means
 - `docs/sql_cheatsheet.md` - quick revision of the SQL used here
 
-## Tools
-SQL (SQLite) | Python 3 (loading only) | GitHub
 
-## License
-Code: MIT. Dataset: CC BY-NC-SA 4.0 (Olist, via Kaggle).
