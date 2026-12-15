@@ -1,0 +1,6 @@
+olist.db
+__pycache__/
+*.pyc
+.DS_Store
+# raw data is not committed (license + size) - see README
+data/*.csv
